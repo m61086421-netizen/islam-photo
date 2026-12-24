@@ -1,1 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسوعة رموز وألقاب فري فاير الاحترافية</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-100 min-h-screen flex flex-col justify-between selection:bg-amber-400 selection:text-black">
 
+    <header class="sticky top-0 z-40 glass-panel border-b border-amber-500/20 px-4 py-3">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-red-600 flex items-center justify-center shadow-lg text-black text-2xl font-black">
+                    亗
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-amber-300 via-amber-400 to-red-500 bg-clip-text text-transparent">
+                        موسوعة رموز وألقاب FREE FIRE
+                    </h1>
+                    <p class="text-xs text-gray-400">صانع زخارف الهيبة والألقاب الملكية والألوان</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 text-xs">
+                <span class="px-3 py-1.5 rounded-lg bg-cyber-card border border-amber-500/30 text-amber-400 font-bold flex items-center gap-1">
+                    <i class="fa-solid fa-crown"></i> VIP EDITION
+                </span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl w-full mx-auto p-4 md:p-6 space-y-6 flex-grow">
+
+        <section class="glass-panel rounded-2xl p-5 border-2 border-amber-500/40 relative overflow-hidden">
+            <div class="flex flex-col gap-4">
+                
+                <div class="bg-black/90 rounded-xl p-4 border border-amber-500/30 relative">
+                    <div class="flex justify-between items-center text-xs text-gray-400 mb-2">
+                        <span class="text-amber-400 font-semibold flex items-center gap-1">
+                            <i class="fa-solid fa-eye"></i> المعاينة المباشرة:
+                        </span>
+                        <span id="charCounter" class="px-2 py-0.5 rounded bg-gray-800 text-gray-300 font-mono">
+                            0 / 12 حرف
+                        </span>
+                    </div>
+
+                    <div class="min-h-[60px] flex items-center justify-center px-4">
+                        <p id="livePreview" class="text-2xl md:text-3xl font-bold text-center neon-gold-text break-all">
+                            ضع اسمك هنا...
+                        </p>
+                    </div>
+
+                    <div id="limitWarning" class="hidden mt-2 text-center text-xs text-red-400 font-bold animate-pulse">
+                        ⚠️ تحذير: تجاوزت 12 حرفاً (الحد المسموح في فري فاير)!
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+                    <div class="md:col-span-8 relative">
+                        <input type="text" id="nameInput" placeholder="اكتب اسمك هنا..." 
+                               class="w-full bg-cyber-card border border-gray-700 rounded-xl px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-amber-400 text-lg">
+                        <button id="btnClear" class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-red-400">
+                            <i class="fa-solid fa-circle-xmark text-lg"></i>
+                        </button>
+                    </div>
+
+                    <div class="md:col-span-4 flex gap-2">
+                        <button id="btnCopy" class="flex-1 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-black font-extrabold py-3 px-4 rounded-xl shadow-lg transition-all active:scale-95 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-copy text-lg"></i> نسخ الاسم
+                        </button>
+                        <button id="btnAutoDecorate" class="bg-cyber-card hover:bg-gray-800 text-amber-400 border border-amber-500/40 font-bold px-4 rounded-xl transition-all active:scale-95 flex items-center gap-2" title="زخرفة ملكية">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div>
+                    <p class="text-xs text-gray-400 mb-2 font-semibold">إطارات سريعة للتحويط:</p>
+                    <div class="flex flex-wrap gap-2">
+                        <button data-prefix="𓆩" data-suffix="𓆪" class="frame-btn glass-card px-3 py-1.5 rounded-lg text-sm text-amber-300">𓆩 الاسم 𓆪</button>
+                        <button data-prefix="𓆩 亗 " data-suffix=" 亗 𓆪" class="frame-btn glass-card px-3 py-1.5 rounded-lg text-sm text-amber-300">𓆩 亗 الاسم 亗 𓆪</button>
+                        <button data-prefix="꧁༺" data-suffix="༻꧂" class="frame-btn glass-card px-3 py-1.5 rounded-lg text-sm text-amber-300">꧁༺ الاسم ༻꧂</button>
+                        <button data-prefix="༒ " data-suffix=" ༒" class="frame-btn glass-card px-3 py-1.5 rounded-lg text-sm text-red-400">༒ الاسم ༒</button>
+                        <button data-prefix="⚡ " data-suffix=" ⚡" class="frame-btn glass-card px-3 py-1.5 rounded-lg text-sm text-yellow-400">⚡ الاسم ⚡</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="space-y-4">
+            <div class="flex items-center gap-2 overflow-x-auto pb-2 text-sm font-bold">
+                <button id="tab-symbols" data-tab="symbols" class="tab-btn px-4 py-2.5 rounded-xl whitespace-nowrap bg-gradient-to-r from-amber-500 to-amber-600 text-black shadow-md">
+                    <i class="fa-solid fa-bolt"></i> جميع الرموز النادرة
+                </button>
+                <button id="tab-names" data-tab="names" class="tab-btn px-4 py-2.5 rounded-xl whitespace-nowrap bg-cyber-card text-gray-300 border border-gray-800">
+                    <i class="fa-solid fa-skull"></i> ألقاب جاهزة
+                </button>
+                <button id="tab-colors" data-tab="colors" class="tab-btn px-4 py-2.5 rounded-xl whitespace-nowrap bg-cyber-card text-gray-300 border border-gray-800">
+                    <i class="fa-solid fa-palette"></i> صانع بايو وأكواد الألوان
+                </button>
+            </div>
+        </section>
+
+        <section id="content-symbols" class="space-y-6">
+            <div class="glass-panel p-5 rounded-2xl">
+                <h3 class="text-amber-400 font-bold mb-3 border-b border-gray-800 pb-2">
+                    👑 رموز الملكية والهيبة (انقر لإضافة الرمز فوراً)
+                </h3>
+                <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 lg:grid-cols-10 gap-2" id="royalGrid"></div>
+            </div>
+
+            <div class="glass-panel p-5 rounded-2xl">
+                <h3 class="text-red-400 font-bold mb-3 border-b border-gray-800 pb-2">
+                    ☠️ رموز القتال والأكواد والشر
+                </h3>
+                <div class="grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 lg:grid-cols-10 gap-2" id="combatGrid"></div>
+            </div>
+        </section>
+
+        <section id="content-names" class="hidden space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="readyNamesGrid"></div>
+        </section>
+
+        <section id="content-colors" class="hidden space-y-6">
+            <div class="glass-panel p-6 rounded-2xl space-y-4">
+                <h3 class="text-lg font-bold text-amber-400">🎨 مولد نصوص البايو الملونة لـ Free Fire</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold mb-1 text-gray-300">اختر اللون:</label>
+                        <input type="color" id="bioColorPicker" value="#FF0000" class="w-full h-11 bg-cyber-card border border-gray-700 rounded-xl cursor-pointer p-1">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-semibold mb-1 text-gray-300">النص المراد تلوينه:</label>
+                        <input type="text" id="bioTextInput" value="KING" class="w-full bg-cyber-card border border-gray-700 rounded-xl px-4 py-2.5 text-white">
+                    </div>
+                </div>
+
+                <div class="bg-black/80 p-4 rounded-xl border border-gray-800 space-y-2">
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs text-gray-400">الكود النهائي للبايو:</span>
+                        <button id="btnCopyBio" class="text-xs bg-amber-500 hover:bg-amber-400 text-black font-bold px-3 py-1.5 rounded-lg">
+                            <i class="fa-solid fa-copy"></i> نسخ الكود
+                        </button>
+                    </div>
+                    <div id="generatedBioCode" class="font-mono text-xl text-amber-300 font-bold tracking-wider">
+                        [FF0000]KING
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="border-t border-gray-800 bg-cyber-bg py-4 text-center text-xs text-gray-500">
+        <p>Free Fire Prestige Builder © 2026</p>
+    </footer>
+
+    <div id="toast" class="fixed bottom-6 right-6 bg-amber-500 text-black px-4 py-3 rounded-xl font-bold shadow-2xl flex items-center gap-2 text-sm z-50 hidden">
+        <i class="fa-solid fa-circle-check text-lg"></i>
+        <span id="toastMsg">تم النسخ بنجاح!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
